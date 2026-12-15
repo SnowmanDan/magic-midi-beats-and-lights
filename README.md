@@ -40,6 +40,19 @@ Turn an **Akai APC mini mk2** into a light-up drum machine and sound-effects boa
 
 Every sound is synthesized live in the browser with the Web Audio API, so there are no audio files.
 
+## Govee lights (optional)
+Make Govee smart lights (like a Christmas tree) flash in each pad's color as you play.
+
+1. In the **Govee Home** app, open the light's **Device Settings** and turn on **LAN Control**.
+2. On the computer you play on, which must be on the same Wi-Fi, install [Node.js](https://nodejs.org) 18 or newer, then run:
+   ```bash
+   node govee-bridge/govee-bridge.mjs
+   ```
+   It finds your lights automatically. If it doesn't, pass the light's IP address: `node govee-bridge/govee-bridge.mjs 192.168.1.50`.
+3. In the app, click **🎄 Tree lights**. If Chrome asks to let the site access devices on your local network, click **Allow**.
+
+Why the helper? Govee's local control uses UDP, which web pages can't send, so the bridge passes each pad hit on to the lights. It only listens on your own computer and needs no Govee account or API key.
+
 ## Run it offline
 It's one file. Download `index.html` and open it in Chrome.
 

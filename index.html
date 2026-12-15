@@ -112,7 +112,7 @@
 <canvas id="bg"></canvas>
 <h1 id="title" aria-label="Magic Midi Beats &amp; Lights"></h1>
 <header>
-  <div></div>
+  <div><button id="treeBtn" title="Flash Govee lights with each pad (needs the Govee bridge running on this computer)">🎄 Tree lights: Off</button></div>
   <div id="status">Not started</div>
 </header>
 
@@ -692,6 +692,7 @@ function hit(idx, vel = 1) {
   effects.push({ col, row, fam: pf, t0: performance.now(), vel, seed: Math.random() * 1000 });
   bgHit(idx, pf, vel);
   titleHit(pf, col);
+  window.onPadHit?.(pf.color, vel);                    // optional Govee tree lights (see govee-bridge/)
   if (BANKS[bank].pads) log(`🎲 ${pf.name}`);
   if (midiIsApc) { midiOut.send([0x90, APC.trackBase + col, 1]); setTimeout(() => midiOut.send([0x90, APC.trackBase + col, (col === 4 || col === 5) ? 1 : 0]), 150); }
 }
@@ -872,6 +873,28 @@ window.addEventListener('keyup', e => held.delete(e.key.toLowerCase()));
 
 function log(s) { document.getElementById('log').textContent = s; }
 window.addEventListener('beforeunload', () => { if (midiIsApc) clearDevice(); });
+</script>
+
+<!-- Optional: Govee tree lights. Talks to govee-bridge/govee-bridge.mjs running on this computer. -->
+<script>
+(() => {
+  const BRIDGE = 'http://127.0.0.1:4719', btn = document.getElementById('treeBtn');
+  let on = false;
+  const label = t => btn.textContent = '🎄 Tree lights: ' + t;
+  btn.addEventListener('click', async () => {
+    if (on) { on = false; window.onPadHit = null; label('Off'); return; }
+    label('connecting…');
+    try {
+      const st = await (await fetch(BRIDGE + '/status')).json();
+      on = true;
+      window.onPadHit = (color, vel) => { fetch(BRIDGE + '/hit', { method: 'POST', body: color + ',' + vel.toFixed(2) }).catch(() => {}); };
+      label(st.devices.length ? 'On' : 'On (looking for lights…)');
+    } catch {
+      label('Off');
+      alert('Couldn\'t reach the Govee bridge. Start it on this computer with:\n\nnode govee-bridge/govee-bridge.mjs\n\nSee the README for setup.');
+    }
+  });
+})();
 </script>
 </body>
 </html>
