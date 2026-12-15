@@ -692,7 +692,7 @@ function hit(idx, vel = 1) {
   effects.push({ col, row, fam: pf, t0: performance.now(), vel, seed: Math.random() * 1000 });
   bgHit(idx, pf, vel);
   titleHit(pf, col);
-  window.onPadHit?.(pf.color, vel);                    // optional Govee tree lights (see govee-bridge/)
+  window.onPadHit?.(pf.color, vel, row, col, pf.light);                    // optional Govee tree lights (see govee-bridge/)
   if (BANKS[bank].pads) log(`🎲 ${pf.name}`);
   if (midiIsApc) { midiOut.send([0x90, APC.trackBase + col, 1]); setTimeout(() => midiOut.send([0x90, APC.trackBase + col, (col === 4 || col === 5) ? 1 : 0]), 150); }
 }
@@ -887,7 +887,7 @@ window.addEventListener('beforeunload', () => { if (midiIsApc) clearDevice(); })
     try {
       const st = await (await fetch(BRIDGE + '/status')).json();
       on = true;
-      window.onPadHit = (color, vel) => { fetch(BRIDGE + '/hit', { method: 'POST', body: color + ',' + vel.toFixed(2) }).catch(() => {}); };
+      window.onPadHit = (color, vel, row, col, pattern) => { fetch(BRIDGE + '/hit', { method: 'POST', body: [color, vel.toFixed(2), row, col, pattern].join(',') }).catch(() => {}); };
       label(st.devices.length ? 'On' : 'On (looking for lights…)');
     } catch {
       label('Off');
