@@ -8,7 +8,7 @@ Turn an **Akai APC mini mk2** into a light-up drum machine and sound-effects boa
 
 ## What you need
 - **Chrome or Edge** on Mac, Windows, or Linux. Safari and Firefox don't support Web MIDI.
-- An **Akai APC mini mk2**, plugged in over USB. It's optional: you can also play with your mouse or keyboard.
+- An **Akai APC mini mk2**, plugged in over USB. It's optional: you can also play with your mouse, keyboard, or by touch on an iPad, iPhone, or touchscreen (multi-touch, and you can slide a finger across pads to strum).
 
 ## How to play
 1. Plug in the APC mini mk2 and open the link above.
@@ -27,18 +27,29 @@ Turn an **Akai APC mini mk2** into a light-up drum machine and sound-effects boa
 
 ## Sound banks
 1. 🔥 Fire Kit
-2. 💥 808 Boom
-3. 👾 Arcade 8-Bit
-4. 🚀 Space Drift
-5. ☕ Lo-Fi Chill
-6. 🎻 Orchestra Hits
-7. 🏝️ Island Steel
-8. 🌀 Wobble Drop
-9. 🤪 Cartoon FX
-10. 🪩 Disco Inferno
-11. 🎲 Mystery FX: 64 different sound effects, one per pad
+2. 👾 Arcade 8-Bit
+3. 🚀 Space Drift
+4. ☕ Lo-Fi Chill
+5. 🎻 Orchestra Hits
+6. 🌀 Wobble Drop
+7. 🤪 Cartoon FX
+8. 🎲 Mystery FX: 64 different sound effects, one per pad
+9. 🤡 Silly Sounds: 64 silly sounds, one per pad (barnyard animals, horns, body noises, springs, toys, gag drums, musical gags, cartoon action)
 
-Every sound is synthesized live in the browser with the Web Audio API, so there are no audio files.
+Every pad shows an icon for its sound. Almost every sound is synthesized live in the browser with the Web Audio API. The only recordings are the 8 Barnyard animals in Silly Sounds (see Sound credits).
+
+## Looper
+Record a beat and it plays back in a loop while you jam on top.
+
+| Control | What it does |
+|---|---|
+| Bottom row button 1 | Record (overdub on top of what's there) |
+| Bottom row button 2 | Play / stop |
+| Bottom row button 3 | Clear |
+| Bottom row button 4 | Tap tempo |
+| Bottom row buttons 7 / 8 | Tempo down / up |
+
+It's in 4/4 time with a 1, 2, or 4 bar loop, and each hit keeps the sound bank it was played in.
 
 ## Govee lights (optional)
 Make Govee smart lights (like a Christmas tree) flash in each pad's color as you play.
@@ -68,3 +79,7 @@ Open `index.html` in a text editor. The `BANKS` list near the top holds each kit
 
 ## License
 [MIT](LICENSE)
+
+## Sound credits
+
+The Silly Sounds bank's Barnyard column uses real animal recordings, all CC0 1.0 (public domain) from Freesound. They are embedded inside index.html. Full list with links: [samples/CREDITS.md](samples/CREDITS.md). Thank you to kwahmah_02, bsperan (with pete668), tuberatanka, swatkamus, Bird_man, qubodup (with Jofae), jahjahjahjah and Bidone.
