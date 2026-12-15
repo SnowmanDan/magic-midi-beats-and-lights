@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Magic Midi Beats &amp; Lights</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  /* Fredoka Bold font, SIL Open Font License 1.1, embedded so it works offline */
+  @font-face { font-family:'Fredoka Disco'; src:url(data:font/woff2;base64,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) format('woff2'); font-weight:700; font-display:block; }
+  #bg { position:fixed; inset:0; width:100vw; height:100vh; z-index:-1; display:block; }
+  #title { font-family:'Fredoka Disco', 'Arial Rounded MT Bold', system-ui; font-weight:700; text-align:center;
+           font-size:clamp(34px, 7vw, 76px); line-height:1.1; margin:20px 12px 6px; letter-spacing:.5px; }
+  #title .w { display:inline-block; white-space:nowrap; margin:0 .16em; }
+  /* Liquid glass letters: glossy gradient fill, crisp white rim, moving disco shine, tight glow */
+  #title .ch { position:relative; display:inline-block; color:transparent;
+    background-image:
+      linear-gradient(110deg, transparent 38%, rgba(255,255,255,.95) 48%, rgba(255,255,255,0) 58%),
+      linear-gradient(180deg, var(--c-light,#fff) 0%, var(--c,#f0f) 52%, var(--c-dark,#606) 100%);
+    background-size: 320% 100%, 100% 100%;
+    background-position: 120% 0, 0 0;
+    -webkit-background-clip:text; background-clip:text;
+    -webkit-text-stroke: 1.5px rgba(255,255,255,.85);
+    filter: drop-shadow(0 0 3px var(--c,#f0f)) drop-shadow(0 0 12px var(--c,#f0f)) drop-shadow(0 5px 0 var(--c-dark,#303));
+    transition: transform 140ms cubic-bezier(.3,1.6,.5,1);
+    animation: shine 3.2s ease-in-out infinite; animation-delay: var(--d, 0s); }
+  /* glassy highlight on the top half of each letter */
+  #title .ch::after { content:attr(data-ch); position:absolute; left:0; top:0; color:transparent; pointer-events:none;
+    background:linear-gradient(180deg, rgba(255,255,255,.85) 0%, rgba(255,255,255,.25) 38%, rgba(255,255,255,0) 46%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-stroke:0; }
+  @keyframes shine { 0%, 55% { background-position: 120% 0, 0 0; } 85%, 100% { background-position: -20% 0, 0 0; } }
+  #bankbar { display:flex; align-items:center; gap:12px; margin:16px 0 4px; }
+  #bankName { min-width:260px; text-align:center; font-family:'Fredoka Disco', system-ui; font-size:22px; padding:8px 18px; border-radius:999px;
+              background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.25); box-shadow:inset 0 1px 0 rgba(255,255,255,.35), 0 0 18px rgba(164,60,255,.35); }
+  #bankbar button { border-radius:999px; width:44px; height:44px; padding:0; font-size:18px; }
+  #grid { background:rgba(10,10,16,.55); padding:10px; border-radius:16px; backdrop-filter:blur(3px); }
+  footer { background:rgba(10,10,16,.6); border-radius:12px; margin-bottom:16px; }
+  :root { --bg:#0b0b10; --fg:#e8e8f0; --muted:#8a8aa0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.4 system-ui, -apple-system, sans-serif;
+         display:flex; flex-direction:column; align-items:center; min-height:100vh; }
+  header { width:100%; max-width:760px; padding:18px 16px 8px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  h1 { font-size:20px; margin:0; letter-spacing:.5px; }
+  #status { font-size:13px; color:var(--muted); text-align:right; }
+  #status b { color:var(--fg); }
+  button { background:#2a2a3a; color:var(--fg); border:1px solid #444; border-radius:8px; padding:10px 18px; font-size:15px; cursor:pointer; }
+  button:hover { background:#3a3a50; }
+  #start { font-size:18px; padding:14px 28px; background:#5b3cc4; border-color:#7d5ef0; }
+  #grid { display:grid; grid-template-columns:repeat(8, 1fr); gap:8px; width:min(92vw, 560px); aspect-ratio:1; margin:12px 0; }
+  .cell { border-radius:8px; background:#1a1a24; border:1px solid #2a2a38; transition:background 60ms linear, box-shadow 60ms linear; cursor:pointer; user-select:none; }
+  #legend { display:grid; grid-template-columns:repeat(8, 1fr); gap:8px; width:min(92vw, 560px); font-size:11px; color:var(--muted); text-align:center; }
+  #legend span { display:block; }
+  #legend i { display:block; height:4px; border-radius:2px; margin-bottom:4px; }
+  footer { max-width:760px; padding:16px; font-size:13px; color:var(--muted); }
+  kbd { background:#222; border:1px solid #444; border-radius:4px; padding:1px 5px; font-size:12px; }
+  #log { font-family:"Fredoka Disco", system-ui; font-size:18px; color:#9a9ab5; min-height:1.4em; }
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<h1 id="title" aria-label="Magic Midi Beats &amp; Lights"></h1>
+<header>
+  <div></div>
+  <div id="status">Not started</div>
+</header>
+
+<button id="start">▶ Start (turn on sound + controller)</button>
+<div id="grid"></div>
+<div id="legend"></div>
+<div id="bankbar">
+  <button id="bankDown" title="Previous bank (APC ▼ or keyboard ↓)">▼</button>
+  <div id="bankName">🔥  Bank 1: Fire Kit</div>
+  <button id="bankUp" title="Next bank (APC ▲ or keyboard ↑)">▲</button>
+</div>
+<div id="log"></div>
+
+<footer>
+  <p><b>How it works:</b> each of the 8 columns is a sound family with its own color and light pattern. Higher rows play higher notes.
+  Hit a pad on the controller, click a square here, or use the keyboard: <kbd>Z</kbd>…<kbd>,</kbd> bottom row,
+  <kbd>A</kbd>…<kbd>K</kbd> row 2, <kbd>Q</kbd>…<kbd>I</kbd> row 3, <kbd>1</kbd>…<kbd>8</kbd> row 4.</p>
+  <p><b>Sound banks:</b> press ▲ / ▼ on the APC (bottom row, 5th and 6th buttons), the arrow keys, or the buttons under the grid to flip through 11 banks (bank 11 is 64 different sound effects, one per pad). The bank number flashes on the pads. The right-side scene buttons jump straight to banks 1 to 8.</p>
+  <p>On an APC mini mk2, faders 1 to 8 set each column's volume and fader 9 is master. Leave it alone for 15 seconds and a screensaver starts, with a different design each time: Cyclone, Reverse Cyclone, Rainbow Wave, Matrix Rain, Heartbeat, Starfield, Plasma, Snake, or Fireworks.</p>
+  <p>Use Chrome or Edge. Safari does not support Web MIDI.</p>
+</footer>
+
+<script>
+/* ============================================================
+   CONFIG: edit this section to change sounds, colors and lights
+   ============================================================ */
+
+// One entry per column (left to right).
+// color: hex for the screen. vel: the APC mini mk2 palette index for the real pad.
+// light: which pattern plays around the pad you hit (see PATTERNS below).
+
+// Notes for each row (bottom row = index 0). Minor pentatonic, so any combo sounds good.
+const SCALE = [0, 3, 5, 7, 10, 12, 15, 17];
+const ROOT_HZ = 110; // A2
+
+const IDLE_SECONDS = 15;
+
+/* ============================================================
+   SOUND BANKS: 10 kits. Bank 1 is the original "Fire" kit (custom code in playSound).
+   Every other sound is a list of layers played by voice() below. Layer options:
+     wave: sine|square|sawtooth|triangle|noise   tuned: true = follows the row's scale note
+     f: fixed Hz (rows nudge it up by rowStep)   mult: multiply the frequency
+     chord: [semitones]  detune: cents spread    pitchTo/pitchTime: pitch sweep
+     a/hold/d: attack, hold, decay seconds       peak: loudness 0..1
+     filter: [type, startHz, endHz, time, Q]     fm: [ratio, depth]
+     lfo: [rate Hz, depth, 'filter'|'pitch'|'amp']   at: start delay   times: repeat offsets
+     wet: reverb send 0..1
+   ============================================================ */
+// APC mini mk2 palette indices that are confirmed on the hardware, with matching screen colours
+const C = {
+  red:['#ff2a2a',72], orange:['#ff8a00',61], amber:['#ffb300',96], yellow:['#ffe600',74],
+  green:['#22e05a',87], turq:['#00d9a3',33], cyan:['#00e5ff',78], blue:['#2f6bff',41],
+  purple:['#a43cff',67], pink:['#ff4fd8',95], white:['#f4f4ff',3], brown:['#b5651d',83],
+};
+const fam = (name, c, light, layers) => ({ name, color:C[c][0], vel:C[c][1], light, layers });
+
+const BANKS = [
+  { name:'Fire Kit', icon:'🔥', fam:[
+    fam('Kick','red','ripple'), fam('Snare','orange','cross'), fam('Hi-hat','yellow','sparkle'), fam('Clap','green','diamond'),
+    fam('Bass','cyan','column'), fam('Pluck','blue','row'), fam('Bells','purple','xbeams'), fam('Laser','pink','burst') ]},
+
+  { name:'808 Boom', icon:'💥', fam:[
+    fam('808 Kick','red','ripple',   [{wave:'sine', f:150, rowStep:.05, pitchTo:.3, pitchTime:.08, d:1.2, peak:1}]),
+    fam('Rim','amber','cross',       [{wave:'triangle', f:1700, d:.04, peak:.5}, {wave:'noise', filter:['bandpass',3000,3000,.1,4], d:.03, peak:.4}]),
+    fam('Tick Hat','yellow','sparkle',[{wave:'noise', filter:['highpass',9000,9000,.1,1], d:.035, peak:.4}]),
+    fam('Snap','green','diamond',    [{wave:'noise', filter:['bandpass',1600,1600,.1,2], d:.12, peak:.8, times:[0,.008]}]),
+    fam('808 Bass','orange','column',[{wave:'sine', tuned:true, mult:.5, pitchTo:.92, pitchTime:.4, d:.9, peak:.9}, {wave:'triangle', tuned:true, d:.15, peak:.25}]),
+    fam('Cowbell','white','row',     [{wave:'square', f:540, filter:['bandpass',800,800,.1,3], d:.25, peak:.35}, {wave:'square', f:800, filter:['bandpass',800,800,.1,3], d:.25, peak:.35}]),
+    fam('Conga','brown','xbeams',    [{wave:'sine', f:220, rowStep:.08, pitchTo:.8, pitchTime:.05, d:.25, peak:.8}]),
+    fam('Open Hat','cyan','burst',   [{wave:'noise', filter:['highpass',7000,7000,.1,1], d:.45, peak:.35}]) ]},
+
+  { name:'Arcade 8-Bit', icon:'👾', fam:[
+    fam('Coin','yellow','burst',     [{wave:'square', f:988, d:.06, peak:.25}, {wave:'square', f:1319, at:.07, d:.25, peak:.25}]),
+    fam('Jump','green','column',     [{wave:'square', tuned:true, mult:2, pitchTo:3, pitchTime:.15, d:.18, peak:.25}]),
+    fam('Zap','pink','row',          [{wave:'sawtooth', f:2000, pitchTo:.08, pitchTime:.2, d:.22, peak:.2}]),
+    fam('Power Up','cyan','ripple',  [{wave:'square', tuned:true, mult:2, d:.06, peak:.2, times:[0,.06,.12,.18], chordStep:[0,4,7,12]}]),
+    fam('Boom','red','diamond',      [{wave:'noise', filter:['lowpass',3000,100,.5,1], d:.6, peak:.9}]),
+    fam('Blip','white','sparkle',    [{wave:'square', tuned:true, mult:4, d:.05, peak:.2}]),
+    fam('Chip Bass','blue','cross',  [{wave:'triangle', tuned:true, mult:.5, hold:.12, d:.08, peak:.7}]),
+    fam('Game Over','purple','xbeams',[{wave:'square', tuned:true, mult:2, d:.12, peak:.22, times:[0,.15,.3,.45], chordStep:[7,4,0,-12]}]) ]},
+
+  { name:'Space Drift', icon:'🚀', fam:[
+    fam('Swell Pad','purple','ripple',[{wave:'sawtooth', tuned:true, chord:[0,7,12,15], detune:12, a:.6, hold:.4, d:1.5, peak:.12, filter:['lowpass',600,2500,1,1], wet:.8}]),
+    fam('Shimmer','cyan','sparkle',  [{wave:'sine', tuned:true, mult:8, d:1.2, peak:.12, lfo:[9,.6,'amp'], wet:.9}]),
+    fam('Sonar','turq','diamond',    [{wave:'sine', f:1200, rowStep:.1, d:1.4, peak:.3, wet:1}]),
+    fam('Drone','blue','column',     [{wave:'sawtooth', tuned:true, mult:.25, a:.3, hold:.5, d:1.2, peak:.25, filter:['lowpass',200,800,1.5,6], wet:.5}]),
+    fam('Swoosh','white','row',      [{wave:'noise', a:.3, d:.6, peak:.35, filter:['bandpass',300,6000,.8,3], wet:.7}]),
+    fam('Glass','pink','xbeams',     [{wave:'sine', tuned:true, mult:4, fm:[3.5,1.5], d:1.5, peak:.18, wet:.8}]),
+    fam('Sub Drop','red','burst',    [{wave:'sine', f:120, pitchTo:.25, pitchTime:1, d:1.2, peak:.9}]),
+    fam('Star','yellow','cross',     [{wave:'triangle', tuned:true, mult:8, d:.4, peak:.12, times:[0,.1,.2], wet:1}]) ]},
+
+  { name:'Lo-Fi Chill', icon:'☕', fam:[
+    fam('Soft Kick','brown','ripple',[{wave:'sine', f:110, pitchTo:.45, pitchTime:.06, d:.35, peak:.8, filter:['lowpass',800,800,.1,1]}]),
+    fam('Brush','amber','sparkle',   [{wave:'noise', a:.02, d:.25, peak:.25, filter:['bandpass',2500,2500,.1,1]}]),
+    fam('Crackle','white','sparkle', [{wave:'noise', d:.02, peak:.3, filter:['highpass',4000,4000,.1,1], times:[0,.05,.13,.21]}]),
+    fam('Snap','orange','diamond',   [{wave:'noise', d:.15, peak:.4, filter:['bandpass',1200,1200,.1,1.5], wet:.4}]),
+    fam('Keys','purple','row',       [{wave:'sine', tuned:true, mult:2, chord:[0,3,7,10], d:1.1, peak:.12, lfo:[5,.3,'amp'], wet:.3}]),
+    fam('Mellow Bass','blue','column',[{wave:'triangle', tuned:true, mult:.5, d:.5, peak:.7, filter:['lowpass',500,500,.1,1]}]),
+    fam('Vibes','turq','xbeams',     [{wave:'sine', tuned:true, mult:4, d:.9, peak:.2, lfo:[6,.4,'amp'], wet:.5}]),
+    fam('Tape Stop','pink','burst',  [{wave:'sawtooth', tuned:true, mult:2, pitchTo:.2, pitchTime:.5, d:.5, peak:.15, filter:['lowpass',2000,300,.5,1]}]) ]},
+
+  { name:'Orchestra Hits', icon:'🎻', fam:[
+    fam('Stab','red','burst',        [{wave:'sawtooth', tuned:true, chord:[0,7,12,16,19], detune:10, d:.5, peak:.12, filter:['lowpass',5000,1200,.4,1], wet:.6}]),
+    fam('Timpani','brown','ripple',  [{wave:'sine', tuned:true, mult:.5, pitchTo:.95, pitchTime:.3, d:1.2, peak:.8, wet:.5}, {wave:'noise', d:.06, peak:.2, filter:['lowpass',800,800,.1,1]}]),
+    fam('Strings','amber','row',     [{wave:'sawtooth', tuned:true, chord:[0,7,12], detune:15, a:.25, hold:.3, d:.8, peak:.1, filter:['lowpass',2500,2500,.1,1], lfo:[5.5,6,'pitch'], wet:.7}]),
+    fam('Brass','orange','column',   [{wave:'sawtooth', tuned:true, chord:[0,4,7], a:.04, hold:.2, d:.3, peak:.13, filter:['lowpass',400,3000,.08,2], wet:.4}]),
+    fam('Pizzicato','green','sparkle',[{wave:'sawtooth', tuned:true, mult:2, d:.18, peak:.2, filter:['lowpass',3000,400,.15,2], wet:.5}]),
+    fam('Harp','cyan','xbeams',      [{wave:'triangle', tuned:true, mult:2, d:.7, peak:.2, times:[0,.05,.1,.15], chordStep:[0,7,12,16], wet:.6}]),
+    fam('Glocken','white','cross',   [{wave:'sine', tuned:true, mult:8, fm:[4,.8], d:1, peak:.15, wet:.6}]),
+    fam('Crash','yellow','diamond',  [{wave:'noise', d:1.6, peak:.35, filter:['highpass',5000,5000,.1,1], wet:.5}]) ]},
+
+  { name:'Island Steel', icon:'🏝️', fam:[
+    fam('Steel Pan','turq','ripple', [{wave:'sine', tuned:true, mult:2, fm:[2,.9], d:.9, peak:.3, wet:.3}]),
+    fam('Shaker','yellow','sparkle', [{wave:'noise', a:.03, d:.08, peak:.3, filter:['highpass',6000,6000,.1,1]}]),
+    fam('Bongo Hi','orange','cross', [{wave:'sine', f:420, rowStep:.06, pitchTo:.85, pitchTime:.04, d:.15, peak:.7}]),
+    fam('Bongo Lo','brown','diamond',[{wave:'sine', f:260, rowStep:.06, pitchTo:.85, pitchTime:.05, d:.22, peak:.8}]),
+    fam('Marimba','amber','row',     [{wave:'sine', tuned:true, mult:2, d:.4, peak:.4}, {wave:'sine', tuned:true, mult:8, d:.05, peak:.1}]),
+    fam('Log Drum','green','column', [{wave:'sine', tuned:true, mult:.5, pitchTo:1.05, pitchTime:.05, d:.5, peak:.8}]),
+    fam('Whistle','white','xbeams',  [{wave:'sine', f:2200, rowStep:.05, hold:.15, d:.1, peak:.2, lfo:[25,40,'pitch']}]),
+    fam('Clave','pink','burst',      [{wave:'sine', f:2500, d:.05, peak:.5, wet:.4}]) ]},
+
+  { name:'Wobble Drop', icon:'🌀', fam:[
+    fam('Heavy Kick','red','ripple', [{wave:'sine', f:180, pitchTo:.25, pitchTime:.1, d:.5, peak:1}, {wave:'noise', d:.02, peak:.4}]),
+    fam('Big Snare','white','cross', [{wave:'noise', d:.35, peak:.7, filter:['bandpass',1800,1800,.1,.8], wet:.6}, {wave:'triangle', f:200, d:.12, peak:.4}]),
+    fam('Wobble','green','column',   [{wave:'sawtooth', tuned:true, mult:.5, chord:[0,.1], hold:.5, d:.2, peak:.35, filter:['lowpass',800,800,.1,10], lfo:[6,700,'filter']}]),
+    fam('Growl','purple','row',      [{wave:'square', tuned:true, mult:.5, hold:.3, d:.15, peak:.25, filter:['bandpass',300,1500,.4,8], lfo:[12,400,'filter']}]),
+    fam('Siren','pink','xbeams',     [{wave:'sawtooth', f:600, rowStep:.08, hold:.6, d:.2, peak:.12, lfo:[3,300,'pitch'], wet:.4}]),
+    fam('Riser','cyan','diamond',    [{wave:'noise', a:.9, d:.05, peak:.4, filter:['bandpass',300,8000,1,4]}]),
+    fam('Impact','orange','burst',   [{wave:'sine', f:90, pitchTo:.4, pitchTime:.6, d:1.2, peak:1}, {wave:'noise', d:.8, peak:.4, filter:['lowpass',4000,200,.8,1], wet:.8}]),
+    fam('Laser','yellow','sparkle',  [{wave:'square', f:3000, pitchTo:.05, pitchTime:.15, d:.15, peak:.15, times:[0,.09]}]) ]},
+
+  { name:'Cartoon FX', icon:'🤪', fam:[
+    fam('Boing','green','ripple',    [{wave:'sine', f:150, rowStep:.1, pitchTo:3, pitchTime:.4, d:.5, peak:.6, lfo:[14,80,'pitch']}]),
+    fam('Slide Up','cyan','column',  [{wave:'sine', f:500, rowStep:.05, pitchTo:4, pitchTime:.6, hold:.5, d:.1, peak:.3}]),
+    fam('Slide Down','blue','column',[{wave:'sine', f:2000, rowStep:.05, pitchTo:.25, pitchTime:.6, hold:.5, d:.1, peak:.3}]),
+    fam('Pop','pink','burst',        [{wave:'sine', f:900, rowStep:.08, pitchTo:2.5, pitchTime:.03, d:.06, peak:.6}]),
+    fam('Honk','yellow','cross',     [{wave:'sawtooth', tuned:true, chord:[0,1], hold:.2, d:.1, peak:.2, filter:['bandpass',900,900,.1,4]}]),
+    fam('Zip','orange','row',        [{wave:'noise', d:.25, peak:.35, filter:['bandpass',800,9000,.25,6]}]),
+    fam('Bubbles','turq','sparkle',  [{wave:'sine', f:600, rowStep:.1, pitchTo:2, pitchTime:.05, d:.06, peak:.35, times:[0,.08,.15,.25,.31]}]),
+    fam('Quack','amber','diamond',   [{wave:'sawtooth', f:330, rowStep:.06, pitchTo:.8, pitchTime:.15, d:.18, peak:.3, filter:['bandpass',1400,700,.15,6], times:[0,.22]}]) ]},
+
+  { name:'Disco Inferno', icon:'🪩', fam:[
+    fam('Floor Kick','red','ripple', [{wave:'sine', f:140, pitchTo:.35, pitchTime:.07, d:.4, peak:1}]),
+    fam('Disco Clap','pink','diamond',[{wave:'noise', d:.18, peak:.8, filter:['bandpass',1300,1300,.1,1.5], times:[0,.01,.02], wet:.5}]),
+    fam('Open Hat','yellow','sparkle',[{wave:'noise', d:.3, peak:.3, filter:['highpass',8000,8000,.1,1]}]),
+    fam('Funk Bass','orange','column',[{wave:'sawtooth', tuned:true, mult:.5, d:.3, peak:.5, filter:['lowpass',2500,300,.15,6]}]),
+    fam('String Stab','purple','burst',[{wave:'sawtooth', tuned:true, mult:2, chord:[0,3,7,10], detune:12, d:.35, peak:.08, filter:['lowpass',5000,5000,.1,1], wet:.6}]),
+    fam('Clav','green','row',        [{wave:'square', tuned:true, mult:2, d:.2, peak:.2, filter:['bandpass',1500,800,.2,4]}]),
+    fam('Cowbell','white','cross',   [{wave:'square', f:560, filter:['bandpass',850,850,.1,3], d:.2, peak:.3}, {wave:'square', f:845, filter:['bandpass',850,850,.1,3], d:.2, peak:.3}]),
+    fam('Laser Zap','cyan','xbeams', [{wave:'sine', f:2400, rowStep:.06, pitchTo:.2, pitchTime:.25, d:.3, peak:.3, wet:.4}]) ]},
+];
+
+/* ---------- Bank 11: 64 different sound effects, one per pad ----------
+   Columns are themes (left to right); rows go bottom to top. */
+const N = (name, layers) => ({ name, layers });
+const SFX_COLS = [
+  { theme:'Sci-Fi', c:'purple', pads:[
+    N('Phaser', [{wave:'sawtooth', f:1200, pitchTo:.3, pitchTime:.2, d:.12, peak:.15, times:[0,.12,.24]}]),
+    N('Teleport', [{wave:'sine', f:300, pitchTo:6, pitchTime:.8, hold:.6, d:.3, peak:.3, lfo:[25,.8,'amp'], wet:.6}]),
+    N('Warp Drive', [{wave:'sawtooth', f:80, pitchTo:12, pitchTime:1.2, hold:1, d:.3, peak:.2, filter:['lowpass',300,5000,1.2,2], wet:.5}]),
+    N('Alien Chirp', [{wave:'sine', f:1500, fm:[1.5,3], d:.09, peak:.25, times:[0,.1,.2], chordStep:[0,5,-3]}]),
+    N('Force Field', [{wave:'sawtooth', f:110, chord:[0,.2], hold:.8, d:.3, peak:.3, lfo:[12,.9,'amp'], filter:['lowpass',800,800,.1,2]}]),
+    N('Robot Talk', [{wave:'square', f:800, d:.09, peak:.15, times:[0,.12,.24,.36], chordStep:[0,-5,7,-12]}]),
+    N('Tractor Beam', [{wave:'sine', f:200, a:.2, hold:1, d:.3, peak:.4, lfo:[8,60,'pitch'], wet:.5}]),
+    N('Photon Burst', [{wave:'noise', d:.4, peak:.5, filter:['bandpass',6000,300,.4,3]}, {wave:'sine', f:3000, pitchTo:.1, pitchTime:.3, d:.3, peak:.2}]) ]},
+  { theme:'Cartoon', c:'pink', pads:[
+    N('Boing', [{wave:'sine', f:150, pitchTo:3, pitchTime:.4, d:.5, peak:.6, lfo:[14,80,'pitch']}]),
+    N('Slide Up', [{wave:'sine', f:500, pitchTo:4, pitchTime:.6, hold:.5, d:.1, peak:.3}]),
+    N('Slide Down', [{wave:'sine', f:2000, pitchTo:.25, pitchTime:.6, hold:.5, d:.1, peak:.3}]),
+    N('Pop', [{wave:'sine', f:900, pitchTo:2.5, pitchTime:.03, d:.06, peak:.6}]),
+    N('Bonk', [{wave:'sine', f:800, pitchTo:.3, pitchTime:.1, d:.15, peak:.7}, {wave:'noise', d:.03, peak:.4, filter:['lowpass',2000,2000,.1,1]}]),
+    N('Spring', [{wave:'sine', f:200, pitchTo:2, pitchTime:.6, d:.6, peak:.4, lfo:[20,150,'pitch']}]),
+    N('Quack', [{wave:'sawtooth', f:330, pitchTo:.8, pitchTime:.15, d:.18, peak:.3, filter:['bandpass',1400,700,.15,6], times:[0,.22]}]),
+    N('Zip', [{wave:'noise', d:.25, peak:.35, filter:['bandpass',800,9000,.25,6]}]) ]},
+  { theme:'Retro Game', c:'yellow', pads:[
+    N('Coin', [{wave:'square', f:988, d:.06, peak:.25}, {wave:'square', f:1319, at:.07, d:.25, peak:.25}]),
+    N('Jump', [{wave:'square', f:300, pitchTo:3, pitchTime:.15, d:.18, peak:.25}]),
+    N('Power Up', [{wave:'square', f:440, d:.06, peak:.2, times:[0,.06,.12,.18,.24], chordStep:[0,4,7,12,16]}]),
+    N('1-Up', [{wave:'square', f:660, d:.08, peak:.2, times:[0,.09,.18,.27,.36,.45], chordStep:[4,7,16,12,14,19]}]),
+    N('Ouch', [{wave:'square', f:400, pitchTo:.3, pitchTime:.15, d:.2, peak:.25, lfo:[30,40,'pitch']}]),
+    N('Explosion', [{wave:'noise', d:.7, peak:.9, filter:['lowpass',3000,100,.6,1]}]),
+    N('Blaster', [{wave:'square', f:3000, pitchTo:.05, pitchTime:.15, d:.15, peak:.15}]),
+    N('Game Over', [{wave:'square', f:440, d:.14, peak:.22, times:[0,.17,.34,.51], chordStep:[7,4,0,-12]}]) ]},
+  { theme:'Animals', c:'green', pads:[
+    N('Bird Tweet', [{wave:'sine', f:3000, pitchTo:1.4, pitchTime:.05, d:.07, peak:.25, times:[0,.1,.2]}]),
+    N('Cricket', [{wave:'sine', f:4500, hold:.15, d:.05, peak:.15, lfo:[30,1,'amp'], times:[0,.4]}]),
+    N('Frog', [{wave:'sawtooth', f:150, hold:.2, d:.08, peak:.4, lfo:[25,1,'amp'], filter:['bandpass',500,500,.1,4], times:[0,.35]}]),
+    N('Meow', [{wave:'sawtooth', f:500, pitchTo:1.6, pitchTime:.15, d:.15, peak:.2, filter:['bandpass',1200,1200,.1,3]}, {wave:'sawtooth', f:800, at:.15, pitchTo:.6, pitchTime:.3, d:.3, peak:.2, filter:['bandpass',1000,700,.3,3]}]),
+    N('Woof', [{wave:'sawtooth', f:180, pitchTo:.65, pitchTime:.12, d:.13, peak:.5, filter:['bandpass',600,600,.1,2], times:[0,.25]}, {wave:'noise', d:.08, peak:.3, filter:['bandpass',900,900,.1,2], times:[0,.25]}]),
+    N('Owl', [{wave:'sine', f:400, pitchTo:.85, pitchTime:.3, a:.05, hold:.25, d:.15, peak:.4, times:[0,.5], wet:.5}]),
+    N('Bee', [{wave:'sawtooth', f:220, hold:1, d:.2, peak:.2, lfo:[5,15,'pitch'], filter:['bandpass',600,600,.1,2]}]),
+    N('Whale', [{wave:'sine', f:300, pitchTo:2, pitchTime:1.5, a:.4, hold:.8, d:.6, peak:.4, wet:1}]) ]},
+  { theme:'Household', c:'orange', pads:[
+    N('Doorbell', [{wave:'sine', f:660, d:.8, peak:.4, wet:.5}, {wave:'sine', f:523, at:.4, d:1, peak:.4, wet:.5}]),
+    N('Phone Ring', [{wave:'sine', f:440, chord:[0,1.5], hold:.4, d:.05, peak:.3, lfo:[20,1,'amp'], times:[0,.6]}]),
+    N('Alarm Clock', [{wave:'square', f:2000, d:.05, peak:.15, times:[0,.08,.16,.24,.4,.48,.56,.64]}]),
+    N('Microwave', [{wave:'sine', f:1500, fm:[2,.1], d:1, peak:.35}]),
+    N('Knock Knock', [{wave:'sine', f:150, pitchTo:.7, pitchTime:.05, d:.08, peak:.8, times:[0,.18,.36]}, {wave:'noise', d:.02, peak:.3, filter:['lowpass',1500,1500,.1,1], times:[0,.18,.36]}]),
+    N('Typewriter', [{wave:'noise', d:.02, peak:.5, filter:['bandpass',3000,3000,.1,2], times:[0,.11,.19,.32,.4,.51]}, {wave:'sine', f:2500, at:.65, d:.6, peak:.25}]),
+    N('Camera', [{wave:'noise', d:.04, peak:.6, filter:['bandpass',2500,2500,.1,1], times:[0,.08]}]),
+    N('Ka-Ching', [{wave:'noise', d:.06, peak:.5, filter:['highpass',3000,3000,.1,1]}, {wave:'sine', f:2000, chord:[0,4], at:.1, d:.9, peak:.3, wet:.4}]) ]},
+  { theme:'Weather', c:'cyan', pads:[
+    N('Thunder', [{wave:'noise', d:.1, peak:.7, filter:['highpass',2000,2000,.1,1]}, {wave:'noise', a:.05, d:2.5, peak:1, filter:['lowpass',800,80,2,1], wet:.6}]),
+    N('Rain', [{wave:'noise', a:.2, hold:1.2, d:.5, peak:.3, filter:['bandpass',3000,3000,.1,.7]}]),
+    N('Wind', [{wave:'noise', a:.5, hold:.6, d:.8, peak:.5, filter:['bandpass',400,1200,1,4], lfo:[.8,300,'filter']}]),
+    N('Water Drop', [{wave:'sine', f:800, pitchTo:2, pitchTime:.05, d:.12, peak:.5, wet:.6}]),
+    N('Bubbles', [{wave:'sine', f:600, pitchTo:2, pitchTime:.05, d:.06, peak:.35, times:[0,.08,.15,.25,.31,.4]}]),
+    N('Ocean Wave', [{wave:'noise', a:.8, d:1.6, peak:.5, filter:['lowpass',300,2000,1.2,1]}]),
+    N('Campfire', [{wave:'noise', d:.015, peak:.5, filter:['highpass',2000,2000,.1,1], times:[0,.07,.11,.23,.3,.38,.52,.6,.71]}, {wave:'noise', a:.1, hold:.6, d:.2, peak:.15, filter:['lowpass',500,500,.1,1]}]),
+    N('Splash', [{wave:'noise', d:.5, peak:.6, filter:['bandpass',2000,500,.4,1]}, {wave:'sine', f:200, pitchTo:.5, pitchTime:.1, d:.15, peak:.5}]) ]},
+  { theme:'Machines', c:'blue', pads:[
+    N('Car Horn', [{wave:'square', f:400, chord:[0,4], hold:.4, d:.05, peak:.2, filter:['bandpass',1000,1000,.1,2]}]),
+    N('Siren', [{wave:'sine', f:700, hold:1.2, d:.2, peak:.3, lfo:[1.5,250,'pitch']}]),
+    N('Train Whistle', [{wave:'sawtooth', f:700, chord:[0,3,7], a:.1, hold:.6, d:.3, peak:.15, filter:['bandpass',1400,1400,.1,2], wet:.4}]),
+    N('Motor Rev', [{wave:'sawtooth', f:60, pitchTo:3, pitchTime:1, hold:.8, d:.3, peak:.35, filter:['lowpass',400,1200,1,2], lfo:[30,.6,'amp']}]),
+    N('Drill', [{wave:'sawtooth', f:300, pitchTo:1.5, pitchTime:.3, hold:.8, d:.1, peak:.2, lfo:[40,.7,'amp'], filter:['lowpass',2500,2500,.1,1]}]),
+    N('Jackhammer', [{wave:'noise', d:.04, peak:.6, filter:['lowpass',1500,1500,.1,1], times:[0,.06,.12,.18,.24,.3,.36,.42,.48,.54]}]),
+    N('Steam Hiss', [{wave:'noise', a:.05, hold:.6, d:.4, peak:.4, filter:['highpass',4000,4000,.1,1]}]),
+    N('Backup Beep', [{wave:'square', f:1000, hold:.25, d:.03, peak:.15, times:[0,.5]}]) ]},
+  { theme:'Party', c:'red', pads:[
+    N('Air Horn', [{wave:'sawtooth', f:440, chord:[0,.3,7], hold:.7, d:.1, peak:.2, filter:['lowpass',3000,3000,.1,1]}]),
+    N('Drum Roll', [{wave:'noise', d:.06, peak:.4, filter:['bandpass',2000,2000,.1,1], times:Array.from({length:16},(_, i) => i * .05)}, {wave:'noise', at:.85, d:1, peak:.4, filter:['highpass',5000,5000,.1,1]}]),
+    N('Ba-Dum-Tss', [{wave:'triangle', f:200, d:.12, peak:.6, times:[0,.18]}, {wave:'noise', at:.36, d:.9, peak:.35, filter:['highpass',6000,6000,.1,1]}]),
+    N('Applause', [{wave:'noise', d:.03, peak:.4, filter:['bandpass',1800,1800,.1,1], times:Array.from({length:30},(_, i) => i * .045 + (i % 3) * .013)}]),
+    N('Kazoo', [{wave:'sawtooth', f:300, hold:.5, d:.1, peak:.2, lfo:[6,8,'pitch'], filter:['bandpass',1000,1000,.1,5]}]),
+    N('Firework', [{wave:'sine', f:600, pitchTo:3, pitchTime:.6, hold:.5, d:.1, peak:.2}, {wave:'noise', at:.7, d:1.5, peak:.8, filter:['lowpass',4000,200,1.2,1], wet:.7}]),
+    N('Party Popper', [{wave:'noise', d:.08, peak:.8, filter:['bandpass',1500,1500,.1,1]}, {wave:'sine', f:2000, pitchTo:.5, pitchTime:.3, d:.3, peak:.15, times:[.05,.1,.15]}]),
+    N('Gong', [{wave:'sine', f:90, fm:[1.4,2], d:3, peak:.7, wet:.6}]) ]},
+];
+const PATTERN_NAMES = ['ripple','cross','sparkle','diamond','column','row','xbeams','burst'];
+BANKS.push({ name:'Mystery FX (64 sounds)', icon:'🎲', pads:true,
+  fam: SFX_COLS.map((col, i) => fam(col.theme, col.c, PATTERN_NAMES[i], [])) });
+// Each pad gets its own light pattern so the whole grid feels random
+function padFam(idx) {
+  const b = BANKS[bank], col = idx % 8;
+  if (!b.pads) return FAMILIES[col];
+  const f = FAMILIES[col];
+  return { ...f, light: PATTERN_NAMES[(idx * 5 + Math.floor(idx / 8) * 3) % 8], name: SFX_COLS[col].pads[Math.floor(idx / 8)].name };
+}
+
+let bank = 0;
+let FAMILIES = BANKS[0].fam;
+
+let reverb = null, reverbIn = null;
+function makeReverb() {
+  reverbIn = audio.createGain(); reverbIn.gain.value = 0.5;
+  reverb = audio.createConvolver();
+  const len = audio.sampleRate * 2.4, ir = audio.createBuffer(2, len, audio.sampleRate);
+  for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3); }
+  reverb.buffer = ir; reverbIn.connect(reverb).connect(master);
+}
+
+function voice(L, row, vel, out, t0) {
+  const times = L.times || [0];
+  times.forEach((off, k) => {
+    const t = t0 + (L.at || 0) + off;
+    let f = L.tuned ? hz(row) * (L.mult || 1) : (L.f || 440) * (1 + row * (L.rowStep ?? 0.06)) * (L.mult || 1);
+    if (L.chordStep) f *= Math.pow(2, L.chordStep[k % L.chordStep.length] / 12);
+    const g = audio.createGain(), a = L.a ?? 0.003, hold = L.hold || 0, d = L.d ?? 0.3;
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(Math.max(0.0002, (L.peak ?? 0.5) * vel), t + a);
+    if (hold) g.gain.setValueAtTime(Math.max(0.0002, (L.peak ?? 0.5) * vel), t + a + hold);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + a + hold + d);
+    const end = t + a + hold + d + 0.05;
+    let node = g;
+    let filt = null;
+    if (L.filter) {
+      const [type, f0, f1, ft, q] = L.filter;
+      filt = audio.createBiquadFilter(); filt.type = type; filt.Q.value = q ?? 1;
+      filt.frequency.setValueAtTime(f0, t); if (f1 !== f0) filt.frequency.exponentialRampToValueAtTime(f1, t + ft);
+      filt.connect(g); node = filt;
+    }
+    g.connect(out);
+    if (L.wet && reverbIn) { const s = audio.createGain(); s.gain.value = L.wet; g.connect(s).connect(reverbIn); }
+    const srcs = [];
+    if (L.wave === 'noise') {
+      const s = audio.createBufferSource(); s.buffer = noiseBuf; s.loop = true; s.connect(node); srcs.push(s);
+    } else {
+      (L.chord || [0]).forEach((semi, ci, arr) => {
+        const o = audio.createOscillator(); o.type = L.wave;
+        const fr = f * Math.pow(2, semi / 12);
+        o.frequency.setValueAtTime(fr, t);
+        if (L.pitchTo) o.frequency.exponentialRampToValueAtTime(fr * L.pitchTo, t + (L.pitchTime || 0.1));
+        if (L.detune && arr.length > 1) o.detune.value = (ci / (arr.length - 1) - 0.5) * 2 * L.detune;
+        if (L.fm) { const m = audio.createOscillator(), mg = audio.createGain(); m.frequency.value = fr * L.fm[0];
+          mg.gain.setValueAtTime(fr * L.fm[1], t); mg.gain.exponentialRampToValueAtTime(fr * L.fm[1] * 0.05 + 0.01, t + a + hold + d);
+          m.connect(mg).connect(o.frequency); m.start(t); m.stop(end); }
+        if (L.lfo && L.lfo[2] === 'pitch') { const l = audio.createOscillator(), lg = audio.createGain(); l.frequency.value = L.lfo[0]; lg.gain.value = L.lfo[1]; l.connect(lg).connect(o.frequency); l.start(t); l.stop(end); }
+        const og = audio.createGain(); og.gain.value = 1 / Math.sqrt(arr.length); o.connect(og).connect(node);
+        srcs.push(o);
+      });
+    }
+    if (L.lfo && L.lfo[2] === 'filter' && filt) { const l = audio.createOscillator(), lg = audio.createGain(); l.frequency.value = L.lfo[0]; lg.gain.value = L.lfo[1]; l.connect(lg).connect(filt.frequency); l.start(t); l.stop(end); }
+    if (L.lfo && L.lfo[2] === 'amp') { const tr = audio.createGain(), l = audio.createOscillator(), lg = audio.createGain();
+      tr.gain.value = 1 - L.lfo[1] / 2; l.frequency.value = L.lfo[0]; lg.gain.value = L.lfo[1] / 2; l.connect(lg).connect(tr.gain);
+      g.disconnect(); g.connect(tr).connect(out); if (L.wet && reverbIn) { const s = audio.createGain(); s.gain.value = L.wet; tr.connect(s).connect(reverbIn); }
+      l.start(t); l.stop(end); }
+    srcs.forEach(s => { s.start(t); s.stop(end); });
+  });
+}
+
+/* ---------- Bank switching ---------- */
+const DIGITS = { '0':['111','101','101','101','111'], '1':['010','110','010','010','111'], '2':['111','001','111','100','111'],
+  '3':['111','001','111','001','111'], '4':['101','101','111','001','001'], '5':['111','100','111','001','111'],
+  '6':['111','100','111','101','111'], '7':['111','001','010','010','010'], '8':['111','101','111','101','111'], '9':['111','101','111','001','111'] };
+let bankSplash = null;   // { t0, cells:Set, fam }
+function setBank(n) {
+  bank = (n + BANKS.length) % BANKS.length;
+  FAMILIES = BANKS[bank].fam;
+  renderLegend();
+  const b = BANKS[bank];
+  document.getElementById('bankName').textContent = `${b.icon}  Bank ${bank + 1}: ${b.name}`;
+  // draw the bank number on the 8x8 grid (3x5 digits, centred)
+  const label = String(bank + 1), on = new Set();
+  const width = label.length * 3 + (label.length - 1), x0 = Math.floor((8 - width) / 2), y0 = 1;
+  [...label].forEach((ch, k) => DIGITS[ch].forEach((line, r) => [...line].forEach((bit, c) => {
+    if (bit === '1') on.add((7 - (y0 + r)) * 8 + x0 + k * 4 + c);
+  })));
+  bankSplash = { t0: performance.now(), cells: on };
+  if (midiIsApc) for (let i = 0; i < 8; i++) midiOut.send([0x90, 112 + i, i === bank % 8 ? 1 : 0]);   // scene LED marks the bank
+  log(`Bank ${bank + 1}: ${b.name}`);
+}
+function renderLegend() {
+  document.getElementById('legend').innerHTML = FAMILIES.map(f =>
+    `<span><i style="background:${f.color}"></i>${f.name}</span>`).join('');
+}
+function lightArrows() { if (midiIsApc) { midiOut.send([0x90, 104, 1]); midiOut.send([0x90, 105, 1]); } }
+
+
+/* ============================================================
+   APC mini mk2 MIDI facts (from Akai's protocol, as summarized on the Bome forum)
+   - 8x8 pads are notes 0..63, note 0 = bottom-left, counting left->right, then upward
+   - LED: Note On; MIDI channel 1..7 = brightness 10%..100%; velocity = color palette index
+   - Track buttons (bottom row, red): notes 100..107. Scene buttons (right, green): 112..119
+   - Faders: CC 48..56 (56 = master)
+   ============================================================ */
+const APC = { brightness:[0,1,2,3,4,5,6], trackBase:100, faderBase:48 };
+
+let audio, master, colGains = [], noiseBuf;
+let midiOut = null, midiIsApc = false, lastOutId = null;
+let lastHit = performance.now();
+const effects = [];              // active light effects
+const ledState = new Array(64).fill(-1);   // what we last sent to the device (encoded)
+const cells = [];
+
+/* ---------- Screen grid ---------- */
+const grid = document.getElementById('grid');
+for (let r = 7; r >= 0; r--) for (let c = 0; c < 8; c++) {
+  const d = document.createElement('div');
+  d.className = 'cell';
+  const idx = r * 8 + c;
+  d.addEventListener('pointerdown', () => hit(idx, 1));
+  grid.appendChild(d);
+  cells[idx] = d;
+}
+renderLegend();
+
+/* ---------- Start ---------- */
+document.getElementById('start').addEventListener('click', async e => {
+  e.target.remove();
+  audio = new (window.AudioContext || window.webkitAudioContext)();
+  master = audio.createGain(); master.gain.value = 0.8;
+  const comp = audio.createDynamicsCompressor();
+  master.connect(comp).connect(audio.destination);
+  for (let i = 0; i < 8; i++) { const g = audio.createGain(); g.gain.value = 1; g.connect(master); colGains.push(g); }
+  makeReverb();
+  noiseBuf = audio.createBuffer(1, audio.sampleRate, audio.sampleRate);
+  const ch = noiseBuf.getChannelData(0); for (let i = 0; i < ch.length; i++) ch[i] = Math.random() * 2 - 1;
+  await setupMidi();
+  setBank(0);
+  requestAnimationFrame(render);
+});
+
+/* ---------- MIDI ---------- */
+async function setupMidi() {
+  const st = document.getElementById('status');
+  if (!navigator.requestMIDIAccess) { st.innerHTML = 'No Web MIDI here. Use <b>Chrome</b>. Keyboard and mouse still work.'; return; }
+  try {
+    const access = await navigator.requestMIDIAccess({ sysex:false });
+    const bind = () => {
+      const ins = [...access.inputs.values()], outs = [...access.outputs.values()];
+      ins.forEach(i => i.onmidimessage = onMidi);
+      midiOut = outs.find(o => /apc/i.test(o.name)) || outs.find(o => /akai|mpk|mpd|mpc/i.test(o.name)) || null;
+      const changed = (midiOut && midiOut.id) !== lastOutId;
+      lastOutId = midiOut && midiOut.id;
+      midiIsApc = !!midiOut && /apc/i.test(midiOut.name);
+      if (changed) ledState.fill(-1);
+      st.innerHTML = ins.length
+        ? `Listening to <b>${ins.map(i => i.name).join(', ')}</b>` + (midiOut ? `<br>Lights → <b>${midiOut.name}</b>` : '<br>No light output found')
+        : 'No controller found. Plug it in (keyboard + mouse work meanwhile).';
+      if (midiIsApc && changed) { clearDevice(); lightArrows(); for (let i = 0; i < 8; i++) midiOut.send([0x90, 112 + i, i === bank % 8 ? 1 : 0]); }
+    };
+    access.onstatechange = bind; bind();
+  } catch (err) { st.textContent = 'MIDI permission denied: ' + err.message; }
+}
+
+function onMidi(msg) {
+  const [s, d1, d2] = msg.data, type = s & 0xF0;
+  if (type === 0x90 && d2 > 0) {
+    let idx;
+    if (midiIsApc && d1 === 104) { setBank(bank + 1); return; }   // ▲ button = next bank
+    if (midiIsApc && d1 === 105) { setBank(bank - 1); return; }   // ▼ button = previous bank
+    if (midiIsApc && d1 >= 112 && d1 <= 119) { setBank(d1 - 112); return; } // scene buttons jump to banks 1-8
+    if (d1 < 64 && midiIsApc) idx = d1;                    // APC grid: direct
+    else if (midiIsApc) return;                            // other APC buttons: ignore
+    else idx = ((d1 - 36) % 64 + 64) % 64;                 // other gear (MPK/MPD pads start at 36)
+    hit(idx, d2 / 127);
+    if (!BANKS[bank].pads) log(`note ${d1} vel ${d2} → ${FAMILIES[idx % 8].name}, row ${Math.floor(idx / 8) + 1}`);
+  } else if (type === 0xB0 && d1 >= APC.faderBase && d1 <= APC.faderBase + 8) {
+    const f = d1 - APC.faderBase, v = d2 / 127;
+    if (f === 8) master.gain.value = v; else colGains[f].gain.value = v;
+  }
+}
+
+/* LED output is rate-limited. Sending 60 frames a second of changes floods the
+   controller's USB MIDI buffer and the pads freeze, so we:
+   - only record the wanted state each frame (wantLed),
+   - flush at most LED_BUDGET changed pads every LED_TICK_MS,
+   - re-send a few pads every tick anyway, so a dropped message can't leave a pad stuck. */
+const LED_TICK_MS = 40, LED_BUDGET = 24, LED_RESYNC_PER_TICK = 2;
+const wantLed = new Array(64).fill(0);
+let resyncCursor = 0, flushCursor = 0;
+function sendLed(note, colorVel, level) {           // level 0..1, just records what we want
+  const step = Math.round(Math.max(0, Math.min(1, level)) * 3);          // 4 levels: off, dim, mid, full
+  wantLed[note] = step === 0 ? 0 : (colorVel << 3) | [0, 2, 4, 6][step];
+}
+function writeLed(note, enc) {
+  if (enc === 0) midiOut.send([0x96, note, 0]);
+  else midiOut.send([0x90 | (enc & 7), note, enc >> 3]);
+  ledState[note] = enc;
+}
+setInterval(() => {
+  if (!midiOut || !midiIsApc) return;
+  let sent = 0;
+  for (let i = 0; i < 64 && sent < LED_BUDGET; i++) {
+    const n = (flushCursor + i) % 64;
+    if (ledState[n] !== wantLed[n]) { writeLed(n, wantLed[n]); sent++; }
+  }
+  flushCursor = (flushCursor + 17) % 64;             // rotate so no pad is starved
+  for (let i = 0; i < LED_RESYNC_PER_TICK; i++) {    // slow background resync
+    const n = resyncCursor; resyncCursor = (resyncCursor + 1) % 64;
+    writeLed(n, wantLed[n]);
+  }
+}, LED_TICK_MS);
+function clearDevice() { for (let n = 0; n < 64; n++) midiOut.send([0x96, n, 0]); for (let n = 0; n < 8; n++) midiOut.send([0x90, APC.trackBase + n, 0]); }
+
+/* ---------- Neon bubble title ---------- */
+const TITLE = 'Magic Midi Beats & Lights';
+const NEON = ['#ff2a6d', '#ffe600', '#00e5ff', '#39ff14', '#ff4fd8', '#ff8a00', '#a43cff'];
+const titleChars = [];
+document.getElementById('title').innerHTML = TITLE.split(' ').map(w =>
+  `<span class="w">${[...w].map(ch => `<span class="ch" data-ch="${ch === '&' ? '&amp;' : ch}">${ch === '&' ? '&amp;' : ch}</span>`).join('')}</span>`).join(' ');
+document.querySelectorAll('#title .ch').forEach((el, i) => {
+  titleChars.push(el); el.style.setProperty('--d', (i * 0.09) + 's'); setNeon(el, NEON[i % NEON.length]);
+});
+function setNeon(el, c) {
+  // liquid-glass letter: colour drives a light/mid/dark gradient plus a soft halo
+  el.style.setProperty('--c', c);
+  el.style.setProperty('--c-light', mix('#ffffff', c, 0.45));
+  el.style.setProperty('--c-dark', mix('#000000', c, 0.55));
+}
+let titleWave = 0;
+function titleHit(fam, col) {
+  // a colour wave rolls across the letters, starting from the side of the grid you hit
+  const n = titleChars.length, start = Math.round(col / 7 * (n - 1)), id = ++titleWave;
+  titleChars.forEach((el, i) => setTimeout(() => {
+    if (id !== titleWave) return;
+    setNeon(el, fam.color);
+    el.style.transform = `translateY(-10px) scale(1.18) rotate(${i % 2 ? 6 : -6}deg)`;
+    setTimeout(() => { el.style.transform = ''; }, 140);
+  }, Math.abs(i - start) * 22));
+  clearTimeout(titleHit.t);
+  titleHit.t = setTimeout(() => titleChars.forEach((el, i) => setNeon(el, NEON[i % NEON.length])), 2500);
+}
+
+/* ---------- Background light show (canvas behind everything) ---------- */
+const bg = document.getElementById('bg'), bgx = bg.getContext('2d');
+const particles = [], flashes = [];
+let bgHue = 0, beamSpin = 0, energy = 0;
+function sizeBg() { const d = devicePixelRatio || 1; bg.width = innerWidth * d; bg.height = innerHeight * d; bgx.setTransform(d, 0, 0, d, 0, 0); }
+addEventListener('resize', sizeBg); sizeBg();
+function bgHit(idx, fam, vel) {
+  const r = cells[idx].getBoundingClientRect();
+  const x = r.left + r.width / 2, y = r.top + r.height / 2;
+  energy = Math.min(1, energy + 0.35 * (0.5 + vel / 2));
+  flashes.push({ color: fam.color, t0: performance.now() });
+  const count = 26 + Math.round(vel * 20);
+  for (let i = 0; i < count; i++) {
+    const a = Math.random() * Math.PI * 2, sp = 2 + Math.random() * 7 * (0.5 + vel);
+    particles.push({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 1, life: 1, size: 3 + Math.random() * 7,
+      color: Math.random() < 0.8 ? fam.color : '#ffffff', ring: Math.random() < 0.15 });
+  }
+  if (particles.length > 700) particles.splice(0, particles.length - 700);
+}
+function drawBg(now) {
+  const w = innerWidth, h = innerHeight;
+  energy *= 0.985; bgHue = (bgHue + 0.15 + energy * 2) % 360; beamSpin += 0.002 + energy * 0.02;
+  const g = bgx.createRadialGradient(w / 2, h * 0.35, 0, w / 2, h / 2, Math.max(w, h) * 0.8);
+  g.addColorStop(0, `hsl(${bgHue}, 60%, ${10 + energy * 10}%)`);
+  g.addColorStop(1, `hsl(${(bgHue + 60) % 360}, 70%, 3%)`);
+  bgx.fillStyle = g; bgx.fillRect(0, 0, w, h);
+  bgx.save(); bgx.globalCompositeOperation = 'lighter';
+  // disco spotlight beams sweeping from the top
+  const cx = w / 2, cy = -40, len = Math.hypot(w, h);
+  for (let i = 0; i < 9; i++) {
+    const a = Math.PI / 2 + Math.sin(beamSpin * (1 + i * 0.13) + i * 1.7) * 0.9, half = 0.035 + energy * 0.03;
+    const lg = bgx.createLinearGradient(cx, cy, cx + Math.cos(a) * len, cy + Math.sin(a) * len), hue = (bgHue + i * 40) % 360;
+    lg.addColorStop(0, `hsla(${hue}, 100%, 60%, ${0.2 + energy * 0.35})`);
+    lg.addColorStop(1, `hsla(${hue}, 100%, 60%, 0)`);
+    bgx.fillStyle = lg; bgx.beginPath(); bgx.moveTo(cx, cy);
+    bgx.lineTo(cx + Math.cos(a - half) * len, cy + Math.sin(a - half) * len);
+    bgx.lineTo(cx + Math.cos(a + half) * len, cy + Math.sin(a + half) * len);
+    bgx.closePath(); bgx.fill();
+  }
+  // quick colour wash on each hit
+  for (let i = flashes.length - 1; i >= 0; i--) {
+    const t = (now - flashes[i].t0) / 450; if (t > 1) { flashes.splice(i, 1); continue; }
+    bgx.globalAlpha = 0.22 * (1 - t); bgx.fillStyle = flashes[i].color; bgx.fillRect(0, 0, w, h);
+  }
+  // confetti sparks and rings
+  for (let i = particles.length - 1; i >= 0; i--) {
+    const p = particles[i];
+    p.x += p.vx; p.y += p.vy; p.vy += 0.08; p.vx *= 0.985; p.life -= 0.012;
+    if (p.life <= 0) { particles.splice(i, 1); continue; }
+    bgx.globalAlpha = p.life;
+    if (p.ring) { bgx.strokeStyle = p.color; bgx.lineWidth = 2; bgx.beginPath(); bgx.arc(p.x, p.y, (1 - p.life) * 120, 0, 7); bgx.stroke(); }
+    else { bgx.fillStyle = p.color; bgx.beginPath(); bgx.arc(p.x, p.y, p.size * p.life, 0, 7); bgx.fill(); }
+  }
+  bgx.restore();
+}
+(function bgLoop(now) { drawBg(now); requestAnimationFrame(bgLoop); })(performance.now());
+
+/* ---------- Pad hit ---------- */
+function hit(idx, vel = 1) {
+  if (!audio) return;
+  const col = idx % 8, row = Math.floor(idx / 8);
+  lastHit = performance.now();
+  playSound(col, row, vel);
+  const pf = padFam(idx);
+  effects.push({ col, row, fam: pf, t0: performance.now(), vel, seed: Math.random() * 1000 });
+  bgHit(idx, pf, vel);
+  titleHit(pf, col);
+  if (BANKS[bank].pads) log(`🎲 ${pf.name}`);
+  if (midiIsApc) { midiOut.send([0x90, APC.trackBase + col, 1]); setTimeout(() => midiOut.send([0x90, APC.trackBase + col, (col === 4 || col === 5) ? 1 : 0]), 150); }
+}
+
+/* ---------- Sounds (all synthesized, no files needed) ---------- */
+const hz = row => ROOT_HZ * Math.pow(2, SCALE[row] / 12);
+function env(g, t, peak, attack, decay) {
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(peak, t + attack);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + attack + decay);
+}
+function osc(type, f, t, dur, out) { const o = audio.createOscillator(); o.type = type; o.frequency.setValueAtTime(f, t); o.connect(out); o.start(t); o.stop(t + dur + 0.05); return o; }
+function noise(t, dur, out) { const s = audio.createBufferSource(); s.buffer = noiseBuf; s.connect(out); s.start(t); s.stop(t + dur + 0.05); return s; }
+function filt(type, f, q = 1) { const b = audio.createBiquadFilter(); b.type = type; b.frequency.value = f; b.Q.value = q; return b; }
+
+function playSound(col, row, vel) {
+  if (BANKS[bank].pads) { const v = 0.4 + 0.6 * vel; SFX_COLS[col].pads[row].layers.forEach(L => voice({ rowStep:0, ...L }, 0, v, colGains[col], audio.currentTime)); return; }
+  if (bank !== 0) { const v = 0.3 + 0.7 * vel; FAMILIES[col].layers.forEach(L => voice(L, row, v, colGains[col], audio.currentTime)); return; }
+  const t = audio.currentTime, out = colGains[col], v = 0.25 + 0.75 * vel;
+  const g = audio.createGain(); g.connect(out);
+  switch (col) {
+    case 0: { // Kick: pitch drop; higher rows = punchier/higher
+      const o = osc('sine', 160 + row * 15, t, 0.5, g);
+      o.frequency.exponentialRampToValueAtTime(40 + row * 6, t + 0.12);
+      env(g, t, 1.0 * v, 0.002, 0.45); break; }
+    case 1: { // Snare: noise + tone
+      const f = filt('highpass', 1200 + row * 200); noise(t, 0.25, f); f.connect(g);
+      const g2 = audio.createGain(); g2.connect(out); osc('triangle', 180 + row * 20, t, 0.15, g2); env(g2, t, 0.5 * v, 0.002, 0.12);
+      env(g, t, 0.7 * v, 0.002, 0.18 + row * 0.01); break; }
+    case 2: { // Hi-hat: bright noise; higher rows = longer (open hat)
+      const f = filt('highpass', 7000); noise(t, 0.6, f); f.connect(g);
+      env(g, t, 0.45 * v, 0.001, 0.03 + row * 0.04); break; }
+    case 3: { // Clap: 3 quick bursts
+      const f = filt('bandpass', 1100 + row * 150, 1.5); f.connect(g);
+      [0, 0.012, 0.024].forEach(d => noise(t + d, 0.2, f));
+      env(g, t, 0.8 * v, 0.002, 0.2); break; }
+    case 4: { // Bass: saw through closing filter
+      const f = filt('lowpass', 1800, 8); f.connect(g);
+      osc('sawtooth', hz(row) / 2, t, 0.5, f);
+      f.frequency.setValueAtTime(1800, t); f.frequency.exponentialRampToValueAtTime(120, t + 0.35);
+      env(g, t, 0.7 * v, 0.005, 0.45); break; }
+    case 5: { // Pluck: square, short
+      const f = filt('lowpass', 4000); f.connect(g);
+      osc('square', hz(row) * 2, t, 0.35, f);
+      f.frequency.exponentialRampToValueAtTime(500, t + 0.3);
+      env(g, t, 0.35 * v, 0.002, 0.3); break; }
+    case 6: { // Bells: FM-ish with two partials
+      osc('sine', hz(row) * 4, t, 1.5, g); osc('sine', hz(row) * 4 * 2.76, t, 1.5, g);
+      env(g, t, 0.3 * v, 0.002, 1.4); break; }
+    case 7: { // Laser: fast downward sweep; higher rows start higher
+      const o = osc('sawtooth', 1500 + row * 400, t, 0.35, g);
+      o.frequency.exponentialRampToValueAtTime(80, t + 0.3);
+      env(g, t, 0.3 * v, 0.002, 0.3); break; }
+  }
+}
+
+/* ---------- Light patterns ----------
+   Each returns brightness 0..1 for a cell (dx, dy from the hit pad) at age t seconds. */
+const ring = (d, front, width = 0.8) => Math.max(0, 1 - Math.abs(d - front) / width);
+const PATTERNS = {
+  ripple:  (dx, dy, t)    => ring(Math.max(Math.abs(dx), Math.abs(dy)), t * 14) * Math.max(0, 1 - t / 0.7),
+  diamond: (dx, dy, t)    => ring(Math.abs(dx) + Math.abs(dy), t * 16) * Math.max(0, 1 - t / 0.7),
+  cross:   (dx, dy, t)    => ((dx === 0 || dy === 0) ? 1 : 0) * Math.max(0, 1 - t / 0.35) * (Math.abs(dx) + Math.abs(dy) <= t * 30 ? 1 : 0),
+  xbeams:  (dx, dy, t)    => (Math.abs(dx) === Math.abs(dy) ? 1 : 0) * ring(Math.abs(dx), t * 10, 1.5) * Math.max(0, 1 - t / 1.0),
+  column:  (dx, dy, t)    => (dx === 0 ? ring(Math.abs(dy), t * 18, 1.2) : 0) * Math.max(0, 1 - t / 0.5),
+  row:     (dx, dy, t)    => (dy === 0 ? ring(Math.abs(dx), t * 18, 1.2) : 0) * Math.max(0, 1 - t / 0.5),
+  sparkle: (dx, dy, t, s) => (Math.max(Math.abs(dx), Math.abs(dy)) <= 2 && hash(dx, dy, s, Math.floor(t * 20)) > 0.6 ? 1 : 0) * Math.max(0, 1 - t / 0.4),
+  burst:   (dx, dy, t)    => t < 0.06 ? 1 : ring(Math.hypot(dx, dy), t * 12, 1) * Math.max(0, 1 - t / 0.6),
+};
+function hash(a, b, c, d) { const x = Math.sin(a * 12.9898 + b * 78.233 + c * 37.719 + d * 4.581) * 43758.5453; return x - Math.floor(x); }
+
+/* ---------- Screensavers ----------
+   Each returns [brightness 0..1, rainbow colour index] for a pad (c = column, r = row, t = seconds). */
+const RAINBOW = ['red','orange','amber','yellow','green','turq','cyan','blue','purple','pink'].map(k => ({ color:C[k][0], vel:C[k][1] }));
+const polar = (c, r) => { const x = c - 3.5, y = r - 3.5; return [Math.hypot(x, y), Math.atan2(y, x)]; };
+const SAVERS = [
+  { name:'Cyclone', fn:(c, r, t) => {            // spiral arms spinning out from the centre
+      const [d, a] = polar(c, r), grow = Math.min(5.2, t * 1.6);
+      if (d > grow) return null;
+      const s = Math.sin(a * 2 - d * 1.3 + t * 5);
+      return [Math.max(0, s) * (0.35 + 0.65 * (1 - d / 5.2)), Math.floor(d * 1.5 + t * 2)]; } },
+  { name:'Reverse Cyclone', fn:(c, r, t) => {    // spiral arms closing in from the edges, turning the other way
+      const [d, a] = polar(c, r), reach = 5.2 - Math.min(5.2, t * 1.6);
+      if (d < reach) return null;
+      const s = Math.sin(-a * 2 + d * 1.3 + t * 5);
+      return [Math.max(0, s) * (0.35 + 0.65 * d / 5.2), Math.floor(-d * 1.5 + t * 2) + 5]; } },
+  { name:'Rainbow Wave', fn:(c, r, t) => [0.3 + 0.35 * Math.sin(t * 2 + c * 0.6 + r * 0.4), c + r + Math.floor(t)] },
+  { name:'Matrix Rain', fn:(c, r, t, s) => {     // drops falling down each column
+      const speed = 3 + (hash(c, 1, s, 0) * 4), head = 9 - ((t * speed + hash(c, 2, s, 0) * 16) % 16);
+      const tail = r - head; if (tail < 0 || tail > 4) return null;
+      return [1 - tail / 4.5, 4 + (tail > 0 ? 1 : 0)]; } },
+  { name:'Heartbeat', fn:(c, r, t) => {          // double pulse rings from the centre
+      const [d] = polar(c, r), beat = t % 1.4, p = beat < .25 ? beat / .25 : beat < .5 ? (beat - .25) / .25 : 9;
+      return [Math.max(0, 1 - Math.abs(d - p * 5) / 1.2) * (beat < .25 ? 1 : .7), 0]; } },
+  { name:'Starfield', fn:(c, r, t, s) => {       // random twinkling stars
+      const ph = hash(c, r, s, 0) * 6.28, sp = 1 + hash(r, c, s, 1) * 3, b = Math.sin(t * sp + ph);
+      return b > 0.6 ? [(b - 0.6) * 2.5, Math.floor(hash(c, r, s, 2) * 10)] : null; } },
+  { name:'Plasma', fn:(c, r, t) => {             // swirling liquid colours
+      const v = Math.sin(c * .7 + t) + Math.sin(r * .6 - t * 1.3) + Math.sin((c + r) * .5 + t * .7);
+      return [0.25 + 0.2 * Math.sin(v * 2), Math.floor((v + 3) * 1.7)]; } },
+  { name:'Snake', fn:(c, r, t) => {              // a glowing snake zig-zagging the grid
+      const pos = Math.floor(t * 10) % 64, row = Math.floor(pos / 8), col = row % 2 ? 7 - (pos % 8) : pos % 8;
+      const myPos = r * 8 + (r % 2 ? 7 - c : c), back = (pos - myPos + 64) % 64;
+      return back < 8 ? [1 - back / 8, 4 + Math.floor(back / 3)] : null; } },
+  { name:'Fireworks', fn:(c, r, t, s) => {       // bursts popping at random spots
+      const k = Math.floor(t / 1.1), age = t - k * 1.1, x = 1 + hash(k, 1, s, 0) * 5, y = 1 + hash(k, 2, s, 0) * 5;
+      const d = Math.hypot(c - x, r - y), b = Math.max(0, 1 - Math.abs(d - age * 6) / 1) * Math.max(0, 1 - age / 1.1);
+      return b > 0 ? [b, Math.floor(hash(k, 3, s, 0) * 10)] : null; } },
+];
+let saver = null, lastSaver = -1;
+function startSaver(now) {
+  let i; do { i = Math.floor(Math.random() * SAVERS.length); } while (i === lastSaver && SAVERS.length > 1);
+  lastSaver = i; saver = { i, t0: now, seed: Math.random() * 1000 };
+  log(`💤 Screensaver: ${SAVERS[i].name}`);
+}
+
+/* ---------- Render loop (~60fps screen, LED updates only when changed) ---------- */
+function render() {
+  const now = performance.now();
+  const level = new Array(64).fill(0), fam = new Array(64).fill(null);
+  for (let i = effects.length - 1; i >= 0; i--) {
+    const e = effects[i], t = (now - e.t0) / 1000;
+    if (t > 1.2) { effects.splice(i, 1); continue; }
+    const fn = PATTERNS[e.fam.light];
+    for (let idx = 0; idx < 64; idx++) {
+      const dx = idx % 8 - e.col, dy = Math.floor(idx / 8) - e.row;
+      let b = fn(dx, dy, t, e.seed) * (0.5 + 0.5 * e.vel);
+      if (dx === 0 && dy === 0) b = Math.max(b, Math.max(0, 1 - t / 0.25)); // the pad itself flashes
+      if (b > level[idx]) { level[idx] = b; fam[idx] = e.fam; }
+    }
+  }
+  // Screensaver: a different design every time the pads go quiet
+  if (now - lastHit > IDLE_SECONDS * 1000) {
+    if (!saver || now - saver.t0 > 30000) startSaver(now);   // new design when idle starts, and every 30 s
+    const t = (now - saver.t0) / 1000, fade = Math.min(1, t / 1.5);
+    for (let idx = 0; idx < 64; idx++) {
+      const c = idx % 8, r = Math.floor(idx / 8);
+      const out = SAVERS[saver.i].fn(c, r, t, saver.seed);
+      if (!out) continue;
+      const b = out[0] * fade;
+      if (b > level[idx]) { level[idx] = b; fam[idx] = RAINBOW[((out[1] % RAINBOW.length) + RAINBOW.length) % RAINBOW.length]; }
+    }
+  } else if (saver) { saver = null; }
+  if (bankSplash) {
+    const t = (now - bankSplash.t0) / 1000;
+    if (t > 1.1) bankSplash = null;
+    else { const b = t < 0.8 ? 1 : 1 - (t - 0.8) / 0.3;
+      for (let idx = 0; idx < 64; idx++) { const on = bankSplash.cells.has(idx);
+        level[idx] = on ? b : level[idx] * 0.2; fam[idx] = on ? FAMILIES[(idx + Math.floor(t * 12)) % 8] : fam[idx]; } }
+  }
+  for (let idx = 0; idx < 64; idx++) {
+    const f = fam[idx], b = level[idx], el = cells[idx];
+    if (f && b > 0.02) {
+      el.style.background = mix('#1a1a24', f.color, b);
+      el.style.boxShadow = `0 0 ${Math.round(24 * b)}px ${f.color}`;
+    } else { el.style.background = '#1a1a24'; el.style.boxShadow = 'none'; }
+    if (midiIsApc) sendLed(idx, f ? f.vel : 0, f ? b : 0);
+  }
+  requestAnimationFrame(render);
+}
+function mix(a, b, t) {
+  const pa = [1, 3, 5].map(i => parseInt(a.substr(i, 2), 16)), pb = [1, 3, 5].map(i => parseInt(b.substr(i, 2), 16));
+  return `rgb(${pa.map((v, i) => Math.round(v + (pb[i] - v) * t)).join(',')})`;
+}
+
+/* ---------- Computer keyboard ---------- */
+const KEYROWS = ['zxcvbnm,', 'asdfghjk', 'qwertyui', '12345678'];
+const held = new Set();
+document.getElementById('bankUp').addEventListener('click', () => setBank(bank + 1));
+document.getElementById('bankDown').addEventListener('click', () => setBank(bank - 1));
+window.addEventListener('keydown', e => {
+  if (e.key === 'ArrowUp') { e.preventDefault(); setBank(bank + 1); return; }
+  if (e.key === 'ArrowDown') { e.preventDefault(); setBank(bank - 1); return; }
+  const k = e.key.toLowerCase(); if (held.has(k)) return;
+  KEYROWS.forEach((rowKeys, r) => { const c = rowKeys.indexOf(k); if (c >= 0) { held.add(k); hit(r * 8 + c, 0.9); } });
+});
+window.addEventListener('keyup', e => held.delete(e.key.toLowerCase()));
+
+function log(s) { document.getElementById('log').textContent = s; }
+window.addEventListener('beforeunload', () => { if (midiIsApc) clearDevice(); });
+</script>
+</body>
+</html>
