@@ -49,7 +49,7 @@ Open `index.html` in a text editor. The `BANKS` list near the top holds each kit
 ## Credits
 - Font: [Fredoka](https://fonts.google.com/specimen/Fredoka), SIL Open Font License 1.1, embedded in the page.
 - APC mini mk2 LED mapping from the [Bome community forum](https://forum.bome.com/t/new-akai-pro-apc-mini-mk2-initial-led-mapping-summary/4752).
-- Built with help from Claude.
+- Built with ideas from my kids and help from Claude. A family that jams together stays together.
 
 *This is an independent fan project. It is not affiliated with or endorsed by Akai Professional or inMusic. "Akai" and "APC" are their trademarks.*
 
